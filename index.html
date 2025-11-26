@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maître Patrick Hoepffner - Avocat à Cognac</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            50: '#f0f4ff',
+                            100: '#d9e2ff',
+                            200: '#b3c6ff',
+                            300: '#809bff',
+                            400: '#4d70ff',
+                            500: '#1a45ff',
+                            600: '#0032e6',
+                            700: '#0026b3',
+                            800: '#001a80',
+                            900: '#000e4d',
+                        },
+                        gold: {
+                            50: '#fffaf0',
+                            100: '#fff2d9',
+                            200: '#ffe5b3',
+                            300: '#ffd780',
+                            400: '#ffc94d',
+                            500: '#ffbb1a',
+                            600: '#e6a200',
+                            700: '#b37b00',
+                            800: '#805500',
+                            900: '#4d2e00',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans antialiased text-gray-800 bg-white">
+    <custom-navbar></custom-navbar>
+
+    <!-- Hero Section -->
+    <section class="relative bg-navy-800 text-white py-20 md:py-32 hero-pattern">
+        <div class="max-w-[1280px] mx-auto px-6 text-center">
+            <h1 class="text-3xl md:text-5xl font-bold mb-4">Maître Patrick Hoepffner</h1>
+            <p class="text-xl md:text-2xl font-light mb-8">Avocat à Cognac</p>
+            <p class="text-2xl md:text-3xl font-semibold mb-10 text-gold-300">Défendez vos droits !</p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="domaines-de-competences.html" class="bg-gold-500 hover:bg-gold-600 text-navy-900 font-bold py-3 px-6 rounded-lg transition duration-300">
+                    Découvrir les domaines de compétences
+                </a>
+                <a href="nous-contacter.html" class="bg-transparent hover:bg-navy-700 border-2 border-white text-white font-bold py-3 px-6 rounded-lg transition duration-300">
+                    Prendre rendez-vous
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Intro Section -->
+    <section class="py-16 bg-white">
+        <div class="max-w-[1280px] mx-auto px-6 max-w-4xl">
+            <p class="text-lg md:text-xl leading-relaxed text-center">
+                Avocat à Cognac depuis plus de 25 ans, Maître Patrick Hoepffner met son expérience au service des particuliers, des entrepreneurs et des collectivités. Son cabinet à taille humaine privilégie l'écoute, la proximité et un suivi personnalisé de chaque dossier.
+            </p>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-[1280px] mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12 text-navy-800">Pourquoi choisir le cabinet ?</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6">
+                <div class="bg-white p-6 rounded-lg shadow-md text-center">
+                    <i data-feather="award" class="w-12 h-12 mx-auto text-gold-500 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Plus de 25 ans d'expérience</h3>
+                    <p class="text-gray-600">Savoir-faire reconnu dans la prévention et le traitement des conflits</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md text-center">
+                    <i data-feather="users" class="w-12 h-12 mx-auto text-gold-500 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Cabinet à taille humaine</h3>
+                    <p class="text-gray-600">Relation privilégiée et suivi personnalisé</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md text-center">
+                    <i data-feather="headphones" class="w-12 h-12 mx-auto text-gold-500 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Écoute attentive</h3>
+                    <p class="text-gray-600">Stratégie juridique adaptée à chaque situation</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md text-center">
+                    <i data-feather="lock" class="w-12 h-12 mx-auto text-gold-500 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Secret professionnel</h3>
+                    <p class="text-gray-600">Discrétion absolue sur tout ce qui nous est confié</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md text-center">
+                    <i data-feather="map-pin" class="w-12 h-12 mx-auto text-gold-500 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Intervention nationale</h3>
+                    <p class="text-gray-600">Représentation devant toutes les juridictions en France</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expertise Preview -->
+    <section class="py-16 bg-white">
+        <div class="max-w-[1280px] mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12 text-navy-800">Domaines de compétences</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-lawyer text-white p-8 rounded-lg">
+                    <i data-feather="briefcase" class="w-10 h-10 mb-4 text-gold-300"></i>
+                    <h3 class="text-xl font-bold mb-3">Droit du travail et droit social</h3>
+                    <p class="mb-4">Relations employeur–salarié, licenciements, harcèlement, rupture conventionnelle, litiges prud'hommaux.</p>
+                    <a href="domaines-de-competences.html" class="inline-flex items-center text-gold-300 font-semibold">
+                        En savoir plus <i data-feather="arrow-right" class="w-4 h-4 ml-2"></i>
+                    </a>
+                </div>
+                <div class="bg-lawyer text-white p-8 rounded-lg">
+                    <i data-feather="home" class="w-10 h-10 mb-4 text-gold-300"></i>
+                    <h3 class="text-xl font-bold mb-3">Droit de la famille</h3>
+                    <p class="mb-4">Divorce, séparation, garde d'enfants, pensions alimentaires, successions.</p>
+                    <a href="domaines-de-competences.html" class="inline-flex items-center text-gold-300 font-semibold">
+                        En savoir plus <i data-feather="arrow-right" class="w-4 h-4 ml-2"></i>
+                    </a>
+                </div>
+                <div class="bg-lawyer text-white p-8 rounded-lg">
+                    <i data-feather="dollar-sign" class="w-10 h-10 mb-4 text-gold-300"></i>
+                    <h3 class="text-xl font-bold mb-3">Droit commercial</h3>
+                    <p class="mb-4">Relations entre commerçants, baux commerciaux, contrats, recouvrement de créances.</p>
+                    <a href="domaines-de-competences.html" class="inline-flex items-center text-gold-300 font-semibold">
+                        En savoir plus <i data-feather="arrow-right" class="w-4 h-4 ml-2"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="text-center mt-12">
+                <a href="domaines-de-competences.html" class="bg-lawyer hover:bg-navy-800 text-white font-bold py-3 px-8 rounded-lg inline-flex items-center transition duration-300">
+                    Voir tous les domaines de compétences
+                    <i data-feather="arrow-right" class="w-5 h-5 ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-[1280px] mx-auto px-6 max-w-4xl">
+            <h2 class="text-3xl font-bold text-center mb-8 text-navy-800">Le cabinet et son implantation</h2>
+            <p class="text-lg mb-8 text-center">
+                Le Cabinet de Maître Hoepffner Patrick se situe dans le centre de Cognac, en Charente. Votre avocat vous représente et défend vos intérêts devant toutes les juridictions dans le département, la région ou le territoire national.
+            </p>
+            <div class="bg-white p-8 rounded-lg shadow-md max-w-xl mx-auto">
+                <div class="flex items-start mb-4">
+                    <i data-feather="map-pin" class="w-6 h-6 mr-4 mt-1 text-gold-500"></i>
+                    <div>
+                        <h3 class="font-bold text-lg">Adresse</h3>
+                        <p>113 Avenue Victor Hugo, 16100 Cognac</p>
+                    </div>
+                </div>
+                <div class="flex items-start mb-4">
+                    <i data-feather="phone" class="w-6 h-6 mr-4 mt-1 text-gold-500"></i>
+                    <div>
+                        <h3 class="font-bold text-lg">Téléphone</h3>
+                        <p>05 45 35 11 68</p>
+                    </div>
+                </div>
+                <div class="flex items-start">
+                    <i data-feather="clock" class="w-6 h-6 mr-4 mt-1 text-gold-500"></i>
+                    <div>
+                        <h3 class="font-bold text-lg">Horaires</h3>
+                        <p>Du lundi au vendredi : 09h00–12h30 et 14h00–18h00</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <custom-footer></custom-footer>
+
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="script.js"></script>
+    <script>feather.replace();</script>
+</body>
+</html>

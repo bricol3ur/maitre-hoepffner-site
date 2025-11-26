@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Maître Patrick Hoepffner</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            50: '#f0f4ff',
+                            100: '#d9e2ff',
+                            200: '#b3c6ff',
+                            300: '#809bff',
+                            400: '#4d70ff',
+                            500: '#1a45ff',
+                            600: '#0032e6',
+                            700: '#0026b3',
+                            800: '#001a80',
+                            900: '#000e4d',
+                        },
+                        gold: {
+                            50: '#fffaf0',
+                            100: '#fff2d9',
+                            200: '#ffe5b3',
+                            300: '#ffd780',
+                            400: '#ffc94d',
+                            500: '#ffbb1a',
+                            600: '#e6a200',
+                            700: '#b37b00',
+                            800: '#805500',
+                            900: '#4d2e00',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans antialiased text-gray-800 bg-white">
+    <custom-navbar></custom-navbar>
+
+    <!-- Hero -->
+    <section class="bg-navy-800 text-white py-16 hero-pattern">
+        <div class="max-w-[1280px] mx-auto px-6">
+            <h1 class="text-3xl md:text-4xl font-bold mb-4">Contactez le cabinet</h1>
+            <p class="text-xl max-w-3xl">
+                Pour toute question, prise de rendez-vous ou demande de renseignements, vous pouvez contacter le cabinet de Maître Patrick Hoepffner.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="py-16 bg-white">
+        <div class="max-w-[1280px] mx-auto px-6 max-w-6xl">
+            <div class="flex flex-col lg:flex-row gap-12">
+                <!-- Contact Info -->
+                <div class="lg:w-1/3">
+                    <div class="bg-gray-50 p-8 rounded-lg sticky top-8">
+                        <h2 class="text-2xl font-bold mb-6 text-navy-800">Informations de contact</h2>
+                        
+                        <div class="mb-6">
+                            <h3 class="font-bold text-lg mb-2">Cabinet de Maître Patrick Hoepffner</h3>
+                            <div class="flex items-start">
+                                <i data-feather="map-pin" class="w-5 h-5 mr-3 mt-1 text-gold-500"></i>
+                                <p>113 Avenue Victor Hugo, 16100 Cognac</p>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-6">
+                            <div class="flex items-start">
+                                <i data-feather="phone" class="w-5 h-5 mr-3 mt-1 text-gold-500"></i>
+                                <p>05 45 35 11 68</p>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-6">
+                            <div class="flex items-start">
+                                <i data-feather="printer" class="w-5 h-5 mr-3 mt-1 text-gold-500"></i>
+                                <p>05 45 35 35 76</p>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-6">
+                            <div class="flex items-start">
+                                <i data-feather="globe" class="w-5 h-5 mr-3 mt-1 text-gold-500"></i>
+                                <p>Français, Anglais</p>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <div class="flex items-start">
+                                <i data-feather="clock" class="w-5 h-5 mr-3 mt-1 text-gold-500"></i>
+                                <p>Du lundi au vendredi : 09h00–12h30 et 14h00–18h00</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Form -->
+                <div class="lg:w-2/3">
+                    <h2 class="text-2xl font-bold mb-6 text-navy-800">Formulaire de contact</h2>
+                    
+                    <form class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="lastname" class="block text-sm font-medium text-gray-700 mb-1">Nom*</label>
+                                <input type="text" id="lastname" name="lastname" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-navy-500 focus:border-navy-500">
+                            </div>
+                            <div>
+                                <label for="firstname" class="block text-sm font-medium text-gray-700 mb-1">Prénom*</label>
+                                <input type="text" id="firstname" name="firstname" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-navy-500 focus:border-navy-500">
+                            </div>
+                        </div>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-gray-700 mb-1">E-mail*</label>
+                                <input type="email" id="email" name="email" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-navy-500 focus:border-navy-500">
+                            </div>
+                            <div>
+                                <label for="phone" class="block text-sm font-medium text-gray-700 mb-1">Téléphone*</label>
+                                <input type="tel" id="phone" name="phone" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-navy-500 focus:border-navy-500">
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label for="subject" class="block text-sm font-medium text-gray-700 mb-1">Objet de la demande*</label>
+                            <select id="subject" name="subject" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-navy-500 focus:border-navy-500">
+                                <option value="" disabled selected>Sélectionnez un sujet</option>
+                                <option value="rendezvous">Prise de rendez-vous</option>
+                                <option value="information">Demande d'information</option>
+                                <option value="droit-travail">Droit du travail</option>
+                                <option value="droit-famille">Droit de la famille</option>
+                                <option value="droit-commercial">Droit commercial</option>
+                                <option value="autre">Autre demande</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Votre message*</label>
+                            <textarea id="message" name="message" rows="6" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-navy-500 focus:border-navy-500"></textarea>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="flex items-center h-5">
+                                <input id="consent" name="consent" type="checkbox" required class="w-4 h-4 text-navy-600 border-gray-300 rounded focus:ring-navy-500">
+                            </div>
+                            <div class="ml-3 text-sm">
+                                <label for="consent" class="font-medium text-gray-700">J'accepte que mes données soient utilisées pour le traitement de ma demande.</label>
+                            </div>
+                        </div>
+                        
+                        <div class="text-sm text-gray-600">
+                            <p>
+                                Les données personnelles communiquées via ce formulaire sont utilisées uniquement pour répondre à votre demande de contact. Elles sont destinées au cabinet de Maître Patrick Hoepffner et à ses éventuels sous-traitants techniques.
+                            </p>
+                            <p class="mt-2">
+                                Vous disposez d'un droit d'accès, de rectification, d'effacement, d'opposition et de limitation du traitement de vos données. Pour exercer ces droits, vous pouvez écrire au 113 Avenue Victor Hugo, 16100 Cognac, ou par e-mail à l'adresse indiquée sur la page.
+                            </p>
+                        </div>
+                        
+                        <div>
+                            <button type="submit" class="bg-lawyer hover:bg-navy-800 text-white font-bold py-3 px-8 rounded-lg inline-flex items-center transition duration-300">
+                                Envoyer le message
+                                <i data-feather="arrow-right" class="w-5 h-5 ml-2"></i>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="bg-gray-50 py-16">
+        <div class="container mx-auto px-6 max-w-6xl">
+            <h2 class="text-2xl font-bold mb-8 text-center text-navy-800">Localisation</h2>
+            
+            <div class="rounded-lg overflow-hidden shadow-lg">
+              <div class="relative w-full" style="padding-top: 56.25%;"> 
+                <iframe
+                  class="absolute top-0 left-0 w-full h-full"
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5574.063272389358!2d-0.32231042328227466!3d45.69033711832137!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4800f3469c6f2983%3A0x5bff75bd210d6e66!2s113%20Av.%20Victor%20Hugo%2C%2016100%20Cognac%2C%20France!5e0!3m2!1sfr!2sbe!4v1764192214765!5m2!1sfr!2sbe"
+                  style="border:0;"
+                  allowfullscreen=""
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+              </div>
+            </div>
+
+
+        </div>
+    </section>
+
+    <custom-footer></custom-footer>
+
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="script.js"></script>
+    <script>feather.replace();</script>
+</body>
+</html>

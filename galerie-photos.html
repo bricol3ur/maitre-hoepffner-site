@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerie photos - Maître Patrick Hoepffner</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            50: '#f0f4ff',
+                            100: '#d9e2ff',
+                            200: '#b3c6ff',
+                            300: '#809bff',
+                            400: '#4d70ff',
+                            500: '#1a45ff',
+                            600: '#0032e6',
+                            700: '#0026b3',
+                            800: '#001a80',
+                            900: '#000e4d',
+                        },
+                        gold: {
+                            50: '#fffaf0',
+                            100: '#fff2d9',
+                            200: '#ffe5b3',
+                            300: '#ffd780',
+                            400: '#ffc94d',
+                            500: '#ffbb1a',
+                            600: '#e6a200',
+                            700: '#b37b00',
+                            800: '#805500',
+                            900: '#4d2e00',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans antialiased text-gray-800 bg-white">
+    <custom-navbar></custom-navbar>
+
+    <!-- Hero -->
+    <section class="bg-navy-800 text-white py-16 hero-pattern">
+        <div class="max-w-[1280px] mx-auto px-6">
+            <h1 class="text-3xl md:text-4xl font-bold mb-4">Galerie photos du cabinet</h1>
+            <p class="text-xl max-w-3xl">
+                Découvrez quelques photos du cabinet de Maître Patrick Hoepffner à Cognac : un lieu d'accueil, d'écoute et de travail, dédié à la défense de vos droits.
+            </p>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="py-16 bg-white">
+        <div class="max-w-[1280px] mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                    <img src="http://static.photos/office/640x360/1" alt="Façade du cabinet" class="w-full h-64 object-cover transition duration-500 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent flex items-end p-6">
+                        <h3 class="text-white font-bold text-lg">Façade du cabinet</h3>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                    <img src="http://static.photos/office/640x360/2" alt="Salle d'attente" class="w-full h-64 object-cover transition duration-500 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent flex items-end p-6">
+                        <h3 class="text-white font-bold text-lg">Salle d'attente</h3>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                    <img src="http://static.photos/office/640x360/3" alt="Bureau de Maître Hoepffner" class="w-full h-64 object-cover transition duration-500 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent flex items-end p-6">
+                        <h3 class="text-white font-bold text-lg">Bureau de Maître Hoepffner</h3>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                    <img src="http://static.photos/office/640x360/4" alt="Espace de travail" class="w-full h-64 object-cover transition duration-500 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent flex items-end p-6">
+                        <h3 class="text-white font-bold text-lg">Espace de travail</h3>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                    <img src="http://static.photos/cityscape/640x360/5" alt="Cabinet au cœur de Cognac" class="w-full h-64 object-cover transition duration-500 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent flex items-end p-6">
+                        <h3 class="text-white font-bold text-lg">Cabinet au cœur de Cognac</h3>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                    <img src="http://static.photos/office/640x360/6" alt="Salle de réunion" class="w-full h-64 object-cover transition duration-500 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent flex items-end p-6">
+                        <h3 class="text-white font-bold text-lg">Salle de réunion</h3>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-16 text-center">
+                <p class="mb-8 text-lg">
+                    Le cabinet est situé au 113 Avenue Victor Hugo, 16100 Cognac, à proximité du centre-ville.
+                </p>
+                <a href="nous-contacter.html" class="bg-lawyer hover:bg-navy-800 text-white font-bold py-3 px-8 rounded-lg inline-flex items-center transition duration-300">
+                    Nous contacter
+                    <i data-feather="arrow-right" class="w-5 h-5 ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <custom-footer></custom-footer>
+
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="script.js"></script>
+    <script>feather.replace();</script>
+</body>
+</html>
